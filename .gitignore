@@ -1,0 +1,61 @@
+# Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
+
+# dependencies
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# Native
+.kotlin/
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Metro
+.metro-health-check*
+
+# debug
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# macOS
+.DS_Store
+*.pem
+
+# local env files
+AGENTS.md
+
+# typescript
+*.tsbuildinfo
+
+# generated native folders
+/ios
+/android
+
+# Local guidance files - do not commit
+AUTH_README.md
+DATABASE_SETUP.md
+DEPENDENCY_CHECK.md
+EMAIL_SETUP.md
+FIX_IOS_ANDROID.md
+TROUBLESHOOTING.md
+
+# Ignore local fix/report markdown files generated during refactor/handoff
+COMPREHENSIVE_FIX_REPORT.md
+FIX_REVISI_REPORT.md
+FIX_REVISI_2_REPORT.md
+HOME_PAGE_UPDATE.md
+PRODUCT_FEATURE.md
+QUICK_FIX_SUMMARY.md
+REFACTORING_REPORT.md
+TAB_NAVIGATION_FIX.md
+BUG_FIX_REPORT.md
+codex_handoff.json
